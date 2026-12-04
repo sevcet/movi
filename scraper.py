@@ -4,16 +4,20 @@ import sys
 import requests
 
 # --- Konfiguracija ---
-# API ključ se sada čita iz GitHub Secrets (ili iz okruženja ako se pokreće lokalno)
 API_KEY = os.environ.get("TMDB_API_KEY")
 if not API_KEY:
     print("GREŠKA: TMDB_API_KEY nije postavljen.")
     sys.exit(1)
 
-OUTPUT_FILE = "1.json"
+OUTPUT_FILE = "movie.json"
 BASE_URL = "https://api.themoviedb.org/3"
 IMAGE_BASE_URL = "https://image.tmdb.org/t/p/original"
 EMBED_BASE_URL = "https://vidsrc.to/embed/movie"
+
+# OVDE PODEŠAVAŠ KOLIKO FILMOVA ŽELIŠ
+# 1 stranica = 20 filmova. 
+# Ako staviš 5, dobićeš 100 filmova. Ako staviš 10, dobićeš 200 filmova.
+MAX_PAGES = 5 
 
 
 def load_existing_version():
@@ -28,14 +32,32 @@ def load_existing_version():
         return 0
 
 
-def fetch_popular_movies():
-    """Preuzima popularne filmove preko TMDB API-ja."""
-    url = f"{BASE_URL}/movie/popular"
-    params = {"api_key": API_KEY, "language": "en-US", "page": 1}
+def fetch_popular_movies(max_pages):
+    """Preuzima popularne filmove preko TMDB API-ja kroz više stranica."""
+    all_movies = []
     
-    resp = requests.get(url, params=params, timeout=30)
-    resp.raise_for_status()
-    return resp.json().get("results", [])
+    # Ovde pravimo petlju koja prolazi kroz stranice (1, 2, 3...)
+    for page in range(1, max_pages + 1):
+        print(f"Preuzimam stranicu {page}...")
+        url = f"{BASE_URL}/movie/popular"
+        params = {"api_key": API_KEY, "language": "en-US", "page": page}
+        
+        try:
+            resp = requests.get(url, params=params, timeout=30)
+            resp.raise_for_status()
+            data = resp.json().get("results", [])
+            
+            # Ako TMDB iz nekog razloga vrati prazno, prekidamo petlju
+            if not data:
+                break
+                
+            all_movies.extend(data)
+        except Exception as e:
+            print(f"Došlo je do greške na stranici {page}: {e}")
+            # Nastavljamo dalje čak i ako jedna stranica pukne
+            continue
+            
+    return all_movies
 
 
 def parse_movies(movies_data):
@@ -48,7 +70,7 @@ def parse_movies(movies_data):
             "id": movie_id,
             "title": movie.get("title", "Nepoznat naslov"),
             "year": int(movie.get("release_date", "0000")[:4]) if movie.get("release_date") else None,
-            "genre": "Naučna fantastika, Akcioni, Avanturistički",  # API ovde ne daje žanrove u listi
+            "genre": "Naučna fantastika, Akcioni, Avanturistički",
             "description": movie.get("overview", "Nema opisa."),
             "imageUrl": f"{IMAGE_BASE_URL}{movie['poster_path']}" if movie.get("poster_path") else "",
             "embedUrl": f"{EMBED_BASE_URL}/{movie_id}",
@@ -66,7 +88,7 @@ def main():
     print(f"Prethodna verzija: {current_version}, nova verzija: {new_version}")
 
     # 2. Preuzmi i parsiraj
-    raw_movies = fetch_popular_movies()
+    raw_movies = fetch_popular_movies(MAX_PAGES)
     items = parse_movies(raw_movies)
 
     if not items:
