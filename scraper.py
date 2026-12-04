@@ -9,7 +9,7 @@ if not API_KEY:
     print("GREŠKA: TMDB_API_KEY nije postavljen.")
     sys.exit(1)
 
-OUTPUT_FILE = "movie.json"
+OUTPUT_FILE = "1.json"
 BASE_URL = "https://api.themoviedb.org/3"
 IMAGE_BASE_URL = "https://image.tmdb.org/t/p/original"
 EMBED_BASE_URL = "https://vidsrc.to/embed/movie"
