@@ -1,0 +1,45 @@
+name: Daily Movie Catalog Update
+
+on:
+  schedule:
+    # Svakog dana u 03:00 UTC (06:00 po srpskom vremenu, zavisno od letnjeg/zimskog vremena)
+    - cron: '0 3 * * *'
+  workflow_dispatch:   # omogućava ručno pokretanje iz Actions taba
+
+permissions:
+  contents: write      # neophodno za git push nazad u repo
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repozitorijuma
+        uses: actions/checkout@v4
+
+      - name: Postavi Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instaliraj zavisnosti
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Pokreni scraper
+        run: python scraper.py
+
+      - name: Commit i push ako je došlo do promene
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add 1.json
+
+          # Sledeća linija je ključna: commituje samo ako ima stvarnih izmena.
+          # `git diff --staged --quiet` vraća exit code 0 ako NEMA razlike.
+          # Dakle, `||` znači "ako IMA razlike, uradi commit".
+          git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje kataloga [skip ci]"
+
+          git push
