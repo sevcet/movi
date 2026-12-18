@@ -1,18 +1,8 @@
 {
-  "version": 15,
+  "version": 16,
   "name": "MyVideoBox Katalog",
   "description": "Automatski generisan katalog",
   "items": [
-    {
-      "id": "1584720",
-      "title": "Recep Ivedik 8 - Part 1: On Tab",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1584720",
-      "type": "embed"
-    },
     {
       "id": "1003596",
       "title": "Avengers: Doomsday",
@@ -24,12 +14,22 @@
       "type": "embed"
     },
     {
+      "id": "1584720",
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1584720",
+      "type": "embed"
+    },
+    {
       "id": "1170608",
       "title": "Dune: Part Three",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
       "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "imageUrl": "https://image.tmdb.org/t/p/original/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
       "embedUrl": "https://vidsrc.to/embed/movie/1170608",
       "type": "embed"
     },
@@ -104,16 +104,6 @@
       "type": "embed"
     },
     {
-      "id": "1481600",
-      "title": "Operation Kabul",
-      "year": 2025,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1481600",
-      "type": "embed"
-    },
-    {
       "id": "693134",
       "title": "Dune: Part Two",
       "year": 2024,
@@ -124,33 +114,13 @@
       "type": "embed"
     },
     {
-      "id": "1301248",
-      "title": "Between 2 Families",
+      "id": "656908",
+      "title": "Ramayana: Rise of a Legend",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1301248",
-      "type": "embed"
-    },
-    {
-      "id": "1437511",
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1437511",
-      "type": "embed"
-    },
-    {
-      "id": "791523",
-      "title": "Wildwood",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/791523",
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/656908",
       "type": "embed"
     },
     {
@@ -161,6 +131,16 @@
       "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
       "imageUrl": "https://image.tmdb.org/t/p/original/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "embedUrl": "https://vidsrc.to/embed/movie/438631",
+      "type": "embed"
+    },
+    {
+      "id": "1481600",
+      "title": "Operation Kabul",
+      "year": 2025,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1481600",
       "type": "embed"
     },
     {
@@ -184,6 +164,46 @@
       "type": "embed"
     },
     {
+      "id": "1301248",
+      "title": "Between 2 Families",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1301248",
+      "type": "embed"
+    },
+    {
+      "id": "791523",
+      "title": "Wildwood",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/791523",
+      "type": "embed"
+    },
+    {
+      "id": "1437511",
+      "title": "How to Rob a Bank",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1437511",
+      "type": "embed"
+    },
+    {
+      "id": "157336",
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/157336",
+      "type": "embed"
+    },
+    {
       "id": "1137888",
       "title": "The Man with the Bag",
       "year": 2026,
@@ -204,16 +224,6 @@
       "type": "embed"
     },
     {
-      "id": "1402181",
-      "title": "Scene",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1402181",
-      "type": "embed"
-    },
-    {
       "id": "1381273",
       "title": "Paper Tiger",
       "year": 2026,
@@ -221,66 +231,6 @@
       "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "imageUrl": "https://image.tmdb.org/t/p/original/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "embedUrl": "https://vidsrc.to/embed/movie/1381273",
-      "type": "embed"
-    },
-    {
-      "id": "1423191",
-      "title": "Resident Evil",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1423191",
-      "type": "embed"
-    },
-    {
-      "id": "157336",
-      "title": "Interstellar",
-      "year": 2014,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/157336",
-      "type": "embed"
-    },
-    {
-      "id": "1765072",
-      "title": "You Can See Everything",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1765072",
-      "type": "embed"
-    },
-    {
-      "id": "872585",
-      "title": "Oppenheimer",
-      "year": 2023,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/872585",
-      "type": "embed"
-    },
-    {
-      "id": "687163",
-      "title": "Project Hail Mary",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/687163",
-      "type": "embed"
-    },
-    {
-      "id": "1389765",
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "imageUrl": "https://image.tmdb.org/t/p/original/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1389765",
       "type": "embed"
     },
     {
@@ -294,13 +244,63 @@
       "type": "embed"
     },
     {
-      "id": "1562642",
-      "title": "Ghost Soldier",
+      "id": "1765072",
+      "title": "You Can See Everything",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1562642",
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1765072",
+      "type": "embed"
+    },
+    {
+      "id": "1003598",
+      "title": "Avengers: Secret Wars",
+      "year": 2027,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1003598",
+      "type": "embed"
+    },
+    {
+      "id": "1423191",
+      "title": "Resident Evil",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1423191",
+      "type": "embed"
+    },
+    {
+      "id": "872585",
+      "title": "Oppenheimer",
+      "year": 2023,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/872585",
+      "type": "embed"
+    },
+    {
+      "id": "1389765",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "imageUrl": "https://image.tmdb.org/t/p/original/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1389765",
+      "type": "embed"
+    },
+    {
+      "id": "687163",
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/687163",
       "type": "embed"
     },
     {
@@ -314,23 +314,13 @@
       "type": "embed"
     },
     {
-      "id": "1153576",
-      "title": "Street Fighter",
+      "id": "1402181",
+      "title": "Scene",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "imageUrl": "https://image.tmdb.org/t/p/original/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1153576",
-      "type": "embed"
-    },
-    {
-      "id": "155",
-      "title": "The Dark Knight",
-      "year": 2008,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/155",
+      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1402181",
       "type": "embed"
     },
     {
@@ -344,6 +334,26 @@
       "type": "embed"
     },
     {
+      "id": "1562642",
+      "title": "Ghost Soldier",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1562642",
+      "type": "embed"
+    },
+    {
+      "id": "1480276",
+      "title": "Inherit",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1480276",
+      "type": "embed"
+    },
+    {
       "id": "278",
       "title": "The Shawshank Redemption",
       "year": 1994,
@@ -351,6 +361,46 @@
       "description": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
       "imageUrl": "https://image.tmdb.org/t/p/original/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
       "embedUrl": "https://vidsrc.to/embed/movie/278",
+      "type": "embed"
+    },
+    {
+      "id": "155",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/155",
+      "type": "embed"
+    },
+    {
+      "id": "238",
+      "title": "The Godfather",
+      "year": 1972,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/238",
+      "type": "embed"
+    },
+    {
+      "id": "1153576",
+      "title": "Street Fighter",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "imageUrl": "https://image.tmdb.org/t/p/original/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1153576",
+      "type": "embed"
+    },
+    {
+      "id": "299534",
+      "title": "Avengers: Endgame",
+      "year": 2019,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/299534",
       "type": "embed"
     },
     {
@@ -374,46 +424,6 @@
       "type": "embed"
     },
     {
-      "id": "1263337",
-      "title": "Heart of the Beast",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1263337",
-      "type": "embed"
-    },
-    {
-      "id": "238",
-      "title": "The Godfather",
-      "year": 1972,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/238",
-      "type": "embed"
-    },
-    {
-      "id": "26817",
-      "title": "Sex and the Single Girl",
-      "year": 1964,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "A womanizing reporter for a sleazy tabloid magazine impersonates his hen-pecked neighbor in order to get an expose on renowned psychologist Helen Gurley Brown.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/26817",
-      "type": "embed"
-    },
-    {
-      "id": "656908",
-      "title": "Ramayana: Rise of a Legend",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/656908",
-      "type": "embed"
-    },
-    {
       "id": "617126",
       "title": "The Fantastic 4: First Steps",
       "year": 2025,
@@ -424,83 +434,23 @@
       "type": "embed"
     },
     {
-      "id": "299534",
-      "title": "Avengers: Endgame",
-      "year": 2019,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/299534",
-      "type": "embed"
-    },
-    {
-      "id": "1480276",
-      "title": "Inherit",
+      "id": "1263337",
+      "title": "Heart of the Beast",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1480276",
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1263337",
       "type": "embed"
     },
     {
-      "id": "1381071",
-      "title": "Godzilla Minus Zero",
-      "year": 2026,
+      "id": "26817",
+      "title": "Sex and the Single Girl",
+      "year": 1964,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1381071",
-      "type": "embed"
-    },
-    {
-      "id": "1538497",
-      "title": "Hexed",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1538497",
-      "type": "embed"
-    },
-    {
-      "id": "671",
-      "title": "Harry Potter and the Philosopher's Stone",
-      "year": 2001,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/671",
-      "type": "embed"
-    },
-    {
-      "id": "1058424",
-      "title": "Hope",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1058424",
-      "type": "embed"
-    },
-    {
-      "id": "1625106",
-      "title": "Permafrost",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1625106",
-      "type": "embed"
-    },
-    {
-      "id": "120",
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "year": 2001,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/120",
+      "description": "A womanizing reporter for a sleazy tabloid magazine impersonates his hen-pecked neighbor in order to get an expose on renowned psychologist Helen Gurley Brown.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/26817",
       "type": "embed"
     },
     {
@@ -524,13 +474,73 @@
       "type": "embed"
     },
     {
-      "id": "1796104",
-      "title": "Omega",
+      "id": "671",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "year": 2001,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/671",
+      "type": "embed"
+    },
+    {
+      "id": "120",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/120",
+      "type": "embed"
+    },
+    {
+      "id": "1058424",
+      "title": "Hope",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1796104",
+      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1058424",
+      "type": "embed"
+    },
+    {
+      "id": "1538497",
+      "title": "Hexed",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1538497",
+      "type": "embed"
+    },
+    {
+      "id": "496243",
+      "title": "Parasite",
+      "year": 2019,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/496243",
+      "type": "embed"
+    },
+    {
+      "id": "1381071",
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1381071",
+      "type": "embed"
+    },
+    {
+      "id": "634649",
+      "title": "Spider-Man: No Way Home",
+      "year": 2021,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/634649",
       "type": "embed"
     },
     {
@@ -554,53 +564,33 @@
       "type": "embed"
     },
     {
-      "id": "496243",
-      "title": "Parasite",
-      "year": 2019,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/496243",
-      "type": "embed"
-    },
-    {
-      "id": "634649",
-      "title": "Spider-Man: No Way Home",
-      "year": 2021,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/634649",
-      "type": "embed"
-    },
-    {
-      "id": "1255833",
-      "title": "Whalefall",
+      "id": "1796104",
+      "title": "Omega",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1255833",
+      "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1796104",
       "type": "embed"
     },
     {
-      "id": "1741617",
-      "title": "Hansel & Gretel's Halloween",
+      "id": "1625106",
+      "title": "Permafrost",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1741617",
+      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1625106",
       "type": "embed"
     },
     {
-      "id": "569094",
-      "title": "Spider-Man: Across the Spider-Verse",
-      "year": 2023,
+      "id": "986056",
+      "title": "Thunderbolts*",
+      "year": 2025,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/569094",
+      "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/986056",
       "type": "embed"
     },
     {
@@ -614,33 +604,13 @@
       "type": "embed"
     },
     {
-      "id": "1401586",
-      "title": "Sonic the Hedgehog 4",
-      "year": 2027,
+      "id": "122",
+      "title": "The Lord of the Rings: The Return of the King",
+      "year": 2003,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1401586",
-      "type": "embed"
-    },
-    {
-      "id": "244786",
-      "title": "Whiplash",
-      "year": 2014,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/244786",
-      "type": "embed"
-    },
-    {
-      "id": "62",
-      "title": "2001: A Space Odyssey",
-      "year": 1968,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/62",
+      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
+      "imageUrl": "https://image.tmdb.org/t/p/original/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/122",
       "type": "embed"
     },
     {
@@ -654,16 +624,6 @@
       "type": "embed"
     },
     {
-      "id": "122",
-      "title": "The Lord of the Rings: The Return of the King",
-      "year": 2003,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
-      "imageUrl": "https://image.tmdb.org/t/p/original/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/122",
-      "type": "embed"
-    },
-    {
       "id": "533535",
       "title": "Deadpool & Wolverine",
       "year": 2024,
@@ -674,13 +634,53 @@
       "type": "embed"
     },
     {
-      "id": "1595124",
-      "title": "Steps",
+      "id": "550988",
+      "title": "Free Guy",
+      "year": 2021,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "A bank teller discovers he is actually a background player in an open-world video game, and decides to become the hero of his own story. Now, in a world where there are no limits, he is determined to be the guy who saves his world his way before it's too late.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/550988",
+      "type": "embed"
+    },
+    {
+      "id": "1255833",
+      "title": "Whalefall",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1595124",
+      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1255833",
+      "type": "embed"
+    },
+    {
+      "id": "1726",
+      "title": "Iron Man",
+      "year": 2008,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1726",
+      "type": "embed"
+    },
+    {
+      "id": "244786",
+      "title": "Whiplash",
+      "year": 2014,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/244786",
+      "type": "embed"
+    },
+    {
+      "id": "335984",
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/335984",
       "type": "embed"
     },
     {
@@ -689,8 +689,18 @@
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
       "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/qkaHqrtTois7OdnBDQ79q1aqeml.jpg",
+      "imageUrl": "https://image.tmdb.org/t/p/original/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "embedUrl": "https://vidsrc.to/embed/movie/1567605",
+      "type": "embed"
+    },
+    {
+      "id": "569094",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/569094",
       "type": "embed"
     },
     {
@@ -699,7 +709,7 @@
       "year": 2000,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
       "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-      "imageUrl": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
+      "imageUrl": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg",
       "embedUrl": "https://vidsrc.to/embed/movie/8871",
       "type": "embed"
     },
@@ -714,76 +724,6 @@
       "type": "embed"
     },
     {
-      "id": "1248832",
-      "title": "Digger",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1248832",
-      "type": "embed"
-    },
-    {
-      "id": "1726",
-      "title": "Iron Man",
-      "year": 2008,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1726",
-      "type": "embed"
-    },
-    {
-      "id": "1090869",
-      "title": "The Lord of the Rings: The Hunt for Gollum",
-      "year": 2027,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1090869",
-      "type": "embed"
-    },
-    {
-      "id": "335984",
-      "title": "Blade Runner 2049",
-      "year": 2017,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/335984",
-      "type": "embed"
-    },
-    {
-      "id": "1400336",
-      "title": "Focker In-Law",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1400336",
-      "type": "embed"
-    },
-    {
-      "id": "1408207",
-      "title": "Zero A.D.: The Birth of Christ",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1408207",
-      "type": "embed"
-    },
-    {
-      "id": "597",
-      "title": "Titanic",
-      "year": 1997,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/597",
-      "type": "embed"
-    },
-    {
       "id": "1581",
       "title": "The Holiday",
       "year": 2006,
@@ -794,43 +734,23 @@
       "type": "embed"
     },
     {
-      "id": "858035",
-      "title": "Klara and the Sun",
-      "year": 2026,
+      "id": "62",
+      "title": "2001: A Space Odyssey",
+      "year": 1968,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/858035",
+      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/62",
       "type": "embed"
     },
     {
-      "id": "858035",
-      "title": "Klara and the Sun",
+      "id": "1741617",
+      "title": "Hansel & Gretel's Halloween",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/858035",
-      "type": "embed"
-    },
-    {
-      "id": "1084244",
-      "title": "Toy Story 5",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1084244",
-      "type": "embed"
-    },
-    {
-      "id": "1379486",
-      "title": "Victorian Psycho",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1379486",
+      "description": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1741617",
       "type": "embed"
     },
     {
@@ -844,23 +764,33 @@
       "type": "embed"
     },
     {
-      "id": "414906",
-      "title": "The Batman",
-      "year": 2022,
+      "id": "597",
+      "title": "Titanic",
+      "year": 1997,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/74xTEgt7R36Fpooo50r9T25onhq.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/414906",
+      "description": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/597",
       "type": "embed"
     },
     {
-      "id": "1400837",
-      "title": "Other Mommy",
+      "id": "1595124",
+      "title": "Steps",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1400837",
+      "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1595124",
+      "type": "embed"
+    },
+    {
+      "id": "1408207",
+      "title": "Zero A.D.: The Birth of Christ",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1408207",
       "type": "embed"
     },
     {
@@ -884,23 +814,43 @@
       "type": "embed"
     },
     {
-      "id": "1084242",
-      "title": "Zootopia 2",
-      "year": 2025,
+      "id": "414906",
+      "title": "The Batman",
+      "year": 2022,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1084242",
+      "description": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/414906",
       "type": "embed"
     },
     {
-      "id": "1101383",
-      "title": "The End of Oak Street",
+      "id": "1248832",
+      "title": "Digger",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1101383",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1248832",
+      "type": "embed"
+    },
+    {
+      "id": "1559982",
+      "title": "Give Me Some Sugah",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1559982",
+      "type": "embed"
+    },
+    {
+      "id": "1084244",
+      "title": "Toy Story 5",
+      "year": 2026,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1084244",
       "type": "embed"
     },
     {
@@ -914,13 +864,43 @@
       "type": "embed"
     },
     {
-      "id": "324857",
-      "title": "Spider-Man: Into the Spider-Verse",
-      "year": 2018,
+      "id": "1400837",
+      "title": "Other Mommy",
+      "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/324857",
+      "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1400837",
+      "type": "embed"
+    },
+    {
+      "id": "566525",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "year": 2021,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/566525",
+      "type": "embed"
+    },
+    {
+      "id": "11",
+      "title": "Star Wars",
+      "year": 1977,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/11",
+      "type": "embed"
+    },
+    {
+      "id": "372058",
+      "title": "Your Name.",
+      "year": 2016,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/372058",
       "type": "embed"
     },
     {
@@ -934,43 +914,33 @@
       "type": "embed"
     },
     {
-      "id": "1078446",
-      "title": "Violent Night 2",
+      "id": "324857",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/324857",
+      "type": "embed"
+    },
+    {
+      "id": "1401586",
+      "title": "Sonic the Hedgehog 4",
+      "year": 2027,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1401586",
+      "type": "embed"
+    },
+    {
+      "id": "1101383",
+      "title": "The End of Oak Street",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1078446",
-      "type": "embed"
-    },
-    {
-      "id": "16869",
-      "title": "Inglourious Basterds",
-      "year": 2009,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/16869",
-      "type": "embed"
-    },
-    {
-      "id": "760104",
-      "title": "X",
-      "year": 2022,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "In 1979, a group of young filmmakers set out to make an adult film in rural Texas, but when their reclusive, elderly hosts catch them in the act, the cast find themselves fighting for their lives.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/lopZSVtXzhFY603E9OqF7O1YKsh.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/760104",
-      "type": "embed"
-    },
-    {
-      "id": "980431",
-      "title": "Avatar Aang: The Last Airbender",
-      "year": 2026,
-      "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/980431",
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1101383",
       "type": "embed"
     },
     {
@@ -984,13 +954,13 @@
       "type": "embed"
     },
     {
-      "id": "1551025",
-      "title": "Guarding Stars",
+      "id": "1400336",
+      "title": "Focker In-Law",
       "year": 2026,
       "genre": "Naučna fantastika, Akcioni, Avanturistički",
-      "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-      "imageUrl": "https://image.tmdb.org/t/p/original/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
-      "embedUrl": "https://vidsrc.to/embed/movie/1551025",
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1400336",
       "type": "embed"
     },
     {
@@ -1001,6 +971,36 @@
       "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
       "imageUrl": "https://image.tmdb.org/t/p/original/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
       "embedUrl": "https://vidsrc.to/embed/movie/76341",
+      "type": "embed"
+    },
+    {
+      "id": "1084242",
+      "title": "Zootopia 2",
+      "year": 2025,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1084242",
+      "type": "embed"
+    },
+    {
+      "id": "106646",
+      "title": "The Wolf of Wall Street",
+      "year": 2013,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "A New York stockbroker refuses to cooperate in a large securities fraud case involving corruption on Wall Street, corporate banking world and mob infiltration. Based on Jordan Belfort's autobiography.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/106646",
+      "type": "embed"
+    },
+    {
+      "id": "76600",
+      "title": "Avatar: The Way of Water",
+      "year": 2022,
+      "genre": "Naučna fantastika, Akcioni, Avanturistički",
+      "description": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/76600",
       "type": "embed"
     }
   ]
